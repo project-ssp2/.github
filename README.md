@@ -1,0 +1,1 @@
+The central hub for the project: https://github.com/project-ssp2/ssp2
